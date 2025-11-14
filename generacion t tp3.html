@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generacion T TP3 - Genshin Impact - Selectores y Pseudo-selectores</title>
+  <link rel="stylesheet" href="styles tp 3 .css">
+</head>
+<body>
+  <header>
+    <h1>TP3: Genshin Impact - Ejercicios de Selectores y Pseudo-selectores</h1>
+  </header>
+  <!-- Ejercicio 1: Encontrar 5 maneras distintas de seleccionar el elemento con id #especial y aplicarle un color de fondo distinto en cada caso. -->
+  <section id="ejercicio1">
+    <h2>Ejercicio 1: Elemento con id <code>#especial</code></h2>
+    <div class="contenedor">
+      <!-- agrego tabindex para permitir foco y ver el :focus en CSS -->
+      <!-- Tema Genshin: este elemento especial representa una Visión -->
+      <div id="especial" tabindex="0" data-vision="anemo">Elemento Especial — Visión: Anemo</div>
+    </div>
+  </section>
+  <!-- Ejercicio 2: Seleccionar todos los elementos pares de una lista con clase .lista-items y cambiar su color de fondo. -->
+  <section id="ejercicio2">
+    <h2>Ejercicio 2: Lista con clase <code>.lista-items</code></h2>
+    <ul class="lista-items">
+      <li>Venti</li>
+      <li>Xiao</li>
+      <li>Keqing</li>
+      <li>Diluc</li>
+      <li>Ganyu</li>
+      <li>Qiqi</li>
+    </ul>
+  </section>
+  <!-- Ejercicio 3: Utilizar pseudo-clases y pseudo-elementos -->
+  <section id="ejercicio3">
+    <h2>Ejercicio 3: Pseudo-clases y Pseudo-elementos</h2>
+  <p>Observa la primera letra de este párrafo para ver el efecto <code>::first-letter</code>. (Ejemplo: personaje)</p>
+  <button>Hover sobre mí (Prueba de interacción Genshin)</button>
+    <form>
+      <input type="text" placeholder="Enfócate en este input">
+      <input type="checkbox" checked> Checkbox
+    </form>
+    <p>Selecciona parte de este texto para ver el efecto <code>::selection</code>.</p>
+  <a href="https://genshin.hoyoverse.com/" target="_blank">Sitio oficial Genshin</a>
+  </section>
+  <!-- Ejercicio 4: Pseudo-selectores adicionales -->
+  <section id="ejercicio4">
+    <h2>Ejercicio 4: Pseudo-selectores adicionales</h2>
+    <p>Pasa el cursor sobre este botón y enfoca el input para ver los cambios.</p>
+    <button>Otro botón</button>
+    <form>
+      <input type="text" placeholder="Otro input">
+    </form>
+  </section>
+  <!-- Ejercicio 5: Seleccionar todos los elementos con la clase .destacado y cambiar su color de texto. -->
+  <section id="ejercicio5">
+    <h2>Ejercicio 5: Elementos con clase <code>.destacado</code></h2>
+  <p class="destacado">Este párrafo es destacado: ¡Información de evento de Genshin!</p>
+  </section>
+  <!-- Ejercicio 6: Seleccionar el primer párrafo de cada sección y aplicarle una negrita. -->
+  <section id="ejercicio6">
+    <h2>Ejercicio 6: Primer párrafo de la sección</h2>
+    <article>
+      <p>Este es el primer párrafo, que debería aparecer en negrita. (Lore introductorio de Genshin)</p>
+      <p>Este es el segundo párrafo.</p>
+    </article>
+  </section>
+  <!-- Ejercicio 7: Seleccionar todos los div que sean hijos directos de otro div y ponerles un borde. -->
+  <section id="ejercicio7">
+    <h2>Ejercicio 7: Divs hijos directos</h2>
+    <div class="padre">
+      <div>Hijo 1</div>
+      <div>Hijo 2</div>
+      <span>No es un div</span>
+      <div>Hijo 3</div>
+    </div>
+  </section>
+  <!-- Ejercicio 8: Seleccionar el último elemento de una lista ordenada y cambiar su tamaño de fuente. -->
+  <section id="ejercicio8">
+    <h2>Ejercicio 8: Último elemento de una lista ordenada</h2>
+    <ol class="lista-ordenada">
+      <li>Comisión de la Casa</li>
+      <li>Dominios</li>
+      <li>Jefes semanales</li>
+      <li>Evento banner</li>
+    </ol>
+  </section>
+  <!-- Ejercicio 9: Enlaces sin target _blank -->
+  <section id="ejercicio9">
+    <h2>Ejercicio 9: Enlaces sin target="_blank"</h2>
+  <a href="https://www.google.com">Google (sin target)</a>
+  <a href="https://www.facebook.com" target="_blank">Facebook (con target)</a>
++    <p>Enlaces Genshin: <a href="https://twitter.com/GenshinImpact" target="_blank">Twitter oficial</a></p>
+  </section>
+  <!-- Ejercicio 10: Párrafos en article -->
+  <section id="ejercicio10">
+    <h2>Ejercicio 10: Párrafos en un article</h2>
+    <article>
+      <p>Párrafo 1 en el artículo.</p>
+      <p>Párrafo 2 en el artículo.</p>
+    </article>
+  </section>
+  <!-- Ejercicio 11: H2 con span -->
+  <section id="ejercicio11">
+    <h2>Ejercicio 11: H2 con un span</h2>
+    <h2>Título <span>destacado</span></h2>
+  </section>
+  <!-- Ejercicio 12: Imágenes con alt definido -->
+  <section id="ejercicio12">
+  <h2>Ejercicio 12: Imágenes con alt definido</h2>
+  <!-- Imagen de ejemplo relacionada con Genshin -->
+  <img src="data:image/webp;base64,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" alt="Xiao fanart" class="genshin-img">
++    <div class="genshin-card" data-character="Xiao">Ficha: Xiao — Adeptus, Visión: Anemo</div>
+  </section>
+  <!-- Ejercicio 13: Tercer elemento de una lista desordenada -->
+  <section id="ejercicio13">
+    <h2>Ejercicio 13: Tercer elemento de una lista desordenada</h2>
+    <ul class="lista-desordenada">
+      <li>Material A</li>
+      <li>Material B</li>
+      <li>Material C (Artefacto)</li>
+      <li>Material D</li>
+    </ul>
+  </section>
+  <!-- Ejercicio 14: Filas impares en una tabla -->
+  <section id="ejercicio14">
+    <h2>Ejercicio 14: Filas impares en una tabla</h2>
+    <table class="tabla-genshin">
+      <tr><td>Dominios</td></tr>
+      <tr><td>Jefes</td></tr>
+      <tr><td>Recursos</td></tr>
+      <tr><td>Eventos</td></tr>
+    </table>
+  </section>
+  <!-- Ejercicio 15: Div con múltiples clases -->
+  <section id="ejercicio15">
+    <h2>Ejercicio 15: Div con dos o más clases</h2>
+  <div class="clase1 clase2 genshin-card" data-character="Keqing">Keqing — Electro, Ficha de personaje</div>
+  </section>
+  <!-- Ejercicio 16: Botón hover -->
+  <section id="ejercicio16">
+    <h2>Ejercicio 16: Botón con efecto hover</h2>
+    <button>Hover sobre mí</button>
+  </section>
+  <!-- Ejercicio 17: Inputs de tipo text en form -->
+  <section id="ejercicio17">
+    <h2>Ejercicio 17: Inputs de tipo text en un form</h2>
+    <form>
+  <input type="text" placeholder="Buscar personaje (ej: Diluc)">
+  <input type="password" placeholder="Contraseña">
+    </form>
+  </section>
+  <!-- Ejercicio 18: P inmediatamente después de H3 -->
+  <section id="ejercicio18">
+    <h2>Ejercicio 18: Párrafo inmediatamente después de un H3</h2>
+    <h3>Título H3</h3>
+    <p>Párrafo que sigue inmediatamente a un H3.</p>
+  </section>
+  <!-- Ejercicio 19: Enlaces visitados -->
+  <section id="ejercicio19">
+    <h2>Ejercicio 19: Enlaces visitados</h2>
+  <a href="https://www.example.com">Enlace de ejemplo</a>
+  <a href="https://www.hoyoverse.com/" target="_blank">Hoyoverse</a>
+  </section>
+  <!-- Ejercicio 20: strong dentro de p -->
+  <section id="ejercicio20">
+    <h2>Ejercicio 20: Elementos <code>strong</code> dentro de un párrafo</h2>
+    <p>Este párrafo contiene un <strong>texto fuerte</strong> para resaltar.</p>
+  </section>
+  <!-- Ejercicio 21: Input deshabilitado -->
+  <section id="ejercicio21">
+    <h2>Ejercicio 21: Input deshabilitado</h2>
+    <form>
+      <input type="text" placeholder="Activo">
+      <input type="text" placeholder="Deshabilitado" disabled>
+    </form>
+  </section>
+  <!-- Ejercicio 22: Items dentro de nav -->
+  <section id="ejercicio22">
+    <h2>Ejercicio 22: Items dentro de un nav</h2>
+    <nav>
+      <ul>
+        <li>Inicio</li>
+        <li>Servicios</li>
+        <li>Contacto</li>
+      </ul>
+    </nav>
+  </section>
+  <!-- Ejercicio 23: Elementos con 'importante' en la clase -->
+  <section id="ejercicio23">
+    <h2>Ejercicio 23: Elementos con 'importante' en la clase</h2>
+    <p class="nota-importante">Este párrafo contiene información importante.</p>
+  </section>
+</body>
+</html>

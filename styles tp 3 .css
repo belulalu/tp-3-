@@ -1,0 +1,209 @@
+/* styles.css - selectores para los ejercicios 1-23 */
+
+/* -------------------------
+   Ejercicio 1: 5 maneras de seleccionar #especial
+   ------------------------- */
+/* 1) Selector por id */
+#especial { background: #ffcccc; padding: 10px; border-radius:6px; }
+/* 2) Selector con etiqueta + id */
+div#especial { background: #ffe6cc; }
+/* 3) Selector descendiente/relación con la clase contenedor */
+.contenedor > #especial { background: #fff2cc; }
+/* 4) Selector por atributo */
+[id="especial"] { background: #e6ffcc; }
+/* 5) Selector funcional :is (misma selección, otra sintaxis) */
+:is(#especial) { background: #e6f0ff; }
+/* Nota: en CSS el orden y la especificidad determinan el estilo final. Aquí listamos 5 formas distintas. */
+
+/* Adicionales interactivos para ver distintos colores en diferentes estados */
+#especial:hover { background: #ffd1dc; cursor: pointer; }
+#especial:focus { outline: 3px solid #7bbcff; background: #d9f7ff; }
+
+/* -------------------------
+   Ejercicio 2: elementos pares de .lista-items
+   ------------------------- */
+.lista-items li:nth-child(even) { background: #f0f8ff; }
+
+/* -------------------------
+   Ejercicio 3: pseudo-clases y pseudo-elementos
+   ------------------------- */
+/* ::first-letter */
+#ejercicio3 p::first-letter { font-size: 2em; color: #6a0dad; font-weight: bold; }
+/* button hover (ya se usa en otros lugares) */
+#ejercicio3 button:hover { background: #ffdf5d; transform: translateY(-2px); }
+/* input focus */
+#ejercicio3 input[type="text"]:focus { outline: 3px solid #4CAF50; }
+/* ::selection */
+#ejercicio3 p::selection { background: #ffb3b3; color: #000; }
+
+/* -------------------------
+   Ejercicio 4: pseudo-selectores adicionales
+   ------------------------- */
+/* :active y :checked como ejemplos */
+#ejercicio4 button:active { transform: scale(0.98); }
+#ejercicio4 input[type="text"]:focus { border-color: #ff6f61; }
+#ejercicio3 input[type="checkbox"]:checked { filter: hue-rotate(20deg); }
+
+/* -------------------------
+   Ejercicio 5: .destacado color de texto
+   ------------------------- */
+.destacado { color: #b30059; font-weight: 600; }
+
+/* -------------------------
+   Ejercicio 6: primer párrafo de cada sección -> negrita
+   ------------------------- */
+section p:first-of-type, section article p:first-of-type { font-weight: bold; }
+
+/* -------------------------
+   Ejercicio 7: div hijos directos de otro div -> borde
+   ------------------------- */
+div > div { border: 2px solid #333; padding: 6px; margin: 6px 0; }
+
+/* -------------------------
+   Ejercicio 8: último elemento de lista ordenada -> tamaño de fuente
+   ------------------------- */
+.lista-ordenada li:last-child { font-size: 1.25em; font-weight: 600; }
+
+/* -------------------------
+   Ejercicio 9: enlaces sin target="_blank" -> subrayado
+   ------------------------- */
+a:not([target="_blank"]) { text-decoration: underline; }
+
+/* -------------------------
+   Ejercicio 10: párrafos dentro de article -> interlineado
+   ------------------------- */
+article p { line-height: 1.8; }
+
+/* -------------------------
+   Ejercicio 11: h2 que tenga un span dentro -> cambiar color
+   ------------------------- */
+/* Usamos :has si el navegador lo soporta (moderno). Como alternativa, coloreamos el span. */
+/* h2:has(span) { color: #2b8a3e; }  <-- puede no funcionar en browsers antiguos */
+h2 span { color: #2b8a3e; }
+
+/* -------------------------
+   Ejercicio 12: imágenes con alt definido -> borde
+   ------------------------- */
+img[alt] { border: 3px solid #888; max-width: 100%; display: block; }
+
+/* -------------------------
+   Adiciones Genshin
+   ------------------------- */
+/* Imagen temática de personaje */
+.genshin-img { max-width: 220px; border-radius: 6px; display: block; margin-top: 8px; }
+
+/* Ficha de personaje: tarjeta con atributo data-character */
+.genshin-card { background: linear-gradient(180deg, #f8f9fb 0%, #eef6ff 100%); border: 1px solid #cfe8ff; padding: 8px 10px; margin-top:8px; border-radius:6px; font-size:0.95rem; }
+
+/* Selector por atributo para diferentes Visiones (ejemplo práctico)
+   Ahora aplicamos un fondo suave y una sombra ligera según la Visión */
+div[data-vision="anemo"] { background: linear-gradient(180deg,#e6fff7,#d9f7ff); box-shadow: 0 6px 18px rgba(30,140,120,0.06); }
+div[data-vision="electro"] { background: linear-gradient(180deg,#f6eefc,#f0e6ff); box-shadow: 0 6px 18px rgba(120,60,160,0.06); }
+div[data-vision="pyro"] { background: linear-gradient(180deg,#fff4ec,#ffe7d6); box-shadow: 0 6px 18px rgba(200,80,20,0.06); }
+div[data-vision="hydro"] { background: linear-gradient(180deg,#e6f5ff,#d8eefc); box-shadow: 0 6px 18px rgba(30,100,200,0.06); }
+div[data-vision="cryo"] { background: linear-gradient(180deg,#f0fbff,#e6f7ff); box-shadow: 0 6px 18px rgba(120,170,200,0.06); }
+div[data-vision="geo"] { background: linear-gradient(180deg,#fff9ef,#fff2d9); box-shadow: 0 6px 18px rgba(180,140,60,0.06); }
+div[data-vision="dendro"] { background: linear-gradient(180deg,#f0fff3,#e5fbe6); box-shadow: 0 6px 18px rgba(60,140,80,0.06); }
+
+/* Selector por atributo data-character: personalización visual */
+.genshin-card[data-character="Xiao"] { border-left: 4px solid #9ad1d8; }
+.genshin-card[data-character="Keqing"] { border-left: 4px solid #c09cff; }
+
+
+/* -------------------------
+   Ejercicio 13: tercer elemento de .lista-desordenada -> cursiva
+   ------------------------- */
+.lista-desordenada li:nth-child(3) { font-style: italic; }
+
+/* -------------------------
+   Ejercicio 14: elementos impares de una tabla -> fondo
+   ------------------------- */
+table tr:nth-child(odd) { background: #f7f7f7; }
+
+/* -------------------------
+   Ejercicio 15: div con al menos dos clases -> sombra
+   ------------------------- */
+/* Seleccionamos cualquier elemento cuyo atributo class contiene un espacio (heurístico para múltiples clases) */
+div[class*=" "] { box-shadow: 0 6px 12px rgba(0,0,0,0.15); padding: 8px; }
+
+/* -------------------------
+   Ejercicio 16: button:hover -> color de fondo
+   ------------------------- */
+button:hover { background: #4CAF50; color: white; }
+
+/* -------------------------
+   Ejercicio 17: inputs type text dentro de form -> borde
+   ------------------------- */
+form input[type="text"] { border: 2px solid #2196F3; padding: 4px 6px; border-radius:4px; }
+
+/* -------------------------
+   Ejercicio 18: p que sigue inmediatamente a un h3 -> color
+   ------------------------- */
+h3 + p { color: #b22222; }
+
+/* -------------------------
+   Ejercicio 19: enlaces visitados -> opacidad
+   ------------------------- */
+a:visited { opacity: 0.6; }
+
+/* -------------------------
+   Ejercicio 20: strong dentro de p -> color
+   ------------------------- */
+p strong { color: #ff4500; }
+
+/* -------------------------
+   Ejercicio 21: input deshabilitado -> color gris
+   ------------------------- */
+input:disabled { color: #777; background: #eee; }
+
+/* -------------------------
+   Ejercicio 22: li dentro de nav -> espaciado
+   ------------------------- */
+nav ul { list-style: none; padding: 0; margin: 0; }
+nav ul li { display: inline-block; margin-right: 14px; }
+
+/* -------------------------
+   Ejercicio 23: elementos con 'importante' en la clase -> negrita
+   ------------------------- */
+[class*="importante"] { font-weight: bold; }
+
+/* -------------------------
+   Estilos para tabla modernizada (reemplaza atributo border)
+   ------------------------- */
+.tabla-genshin { border-collapse: collapse; border: 1px solid #999; width: auto; }
+.tabla-genshin td { padding: 8px 12px; border: 1px solid #ddd; }
+
+
+/* Estilos generales mínimos para presentación */
+/* Fondo general (gradiente) y preparación para imagen de fondo (mapa de Teyvat) */
+body {
+   font-family: Arial, Helvetica, sans-serif;
+   margin: 18px;
+   color: #222;
+   position: relative;
+   z-index: 0;
+   /* degradado base para navegadores sin imagen */
+   background: linear-gradient(120deg, #e8f7ff 0%, #f4e8ff 50%, #fff7e6 100%);
+   background-attachment: fixed;
+   min-height: 100vh;
+}
+
+/* Fondo de mapa de Teyvat con overlay tenue.
+    Coloca una imagen llamada `teyvat-map.jpg` en la misma carpeta que el HTML
+    (c:\Users\claup\Desktop\Nueva carpeta\belu\teyvat-map.jpg) o cambia la ruta abajo.
+    El pseudo-elemento se sitúa detrás del contenido y añade un overlay para legibilidad. */
+body::before {
+   content: "";
+   position: fixed;
+   inset: 0;
+   pointer-events: none;
+   z-index: -1;
+   /* primero el overlay (encima), luego la imagen del mapa */
+   background:
+      linear-gradient(rgba(255,255,255,0.70), rgba(255,255,255,0.78)),
+      url('teyvat-map.jpg') center/cover no-repeat;
+   opacity: 1;
+}
+header h1 { margin-bottom: 12px; }
+section { margin-bottom: 20px; }
+code { background: #f4f4f4; padding: 2px 4px; border-radius: 3px; }
